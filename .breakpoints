@@ -1,0 +1,54 @@
+{
+  "files": {
+    ".d.ts": [
+      {
+        "id": "aa36eb7f-9113-4061-b8c4-6c1c4e6e7b53",
+        "line": 1,
+        "version": 106,
+        "index": 0
+      }
+    ],
+    "index.js": [
+      {
+        "id": "5a66c605-4a20-4d0c-92aa-de0882c63514",
+        "line": 1,
+        "version": 25300,
+        "index": 0
+      },
+      {
+        "id": "2601b73f-1e8f-4b56-95ed-14373666bb4a",
+        "line": 1,
+        "version": 25300,
+        "index": 0
+      },
+      {
+        "id": "2e28f95b-b6d0-4217-990d-0dbc67abfb35",
+        "line": 1,
+        "version": 25300,
+        "index": 0
+      }
+    ],
+    "routes/dev.js": [
+      {
+        "id": "da0baec7-fa1b-40ed-91ea-6de3d1df7894",
+        "line": 16,
+        "version": 4252,
+        "index": 346
+      },
+      {
+        "id": "4e1818ad-48ce-4f9f-9388-8cb3051addd0",
+        "line": 17,
+        "version": 4252,
+        "index": 424
+      }
+    ],
+    "test2.js": [
+      {
+        "id": "7006a23c-08ba-4f14-bccd-2cfc7826b600",
+        "line": 4,
+        "version": 438,
+        "index": 125
+      }
+    ]
+  }
+}
